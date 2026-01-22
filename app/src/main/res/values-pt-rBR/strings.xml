@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Escola v1.0</string>
+    <string name="strN1">Nota 1</string>
+    <string name="strN2">Nota 2</string>
+    <string name="strCalc">Calcular</string>
+    <string name="strMed">Média</string>
+    <string name="strStatus">Situação</string>
+    <string name="strZero">0</string>
+    <string name="strSitAp">Aprovado</string>
+    <string name="strSitRec">Recuperação</string>
+    <string name="strSitRep">Reprovado</string>
+    <string name="strMsgAp">Parabéns!</string>
+    <string name="strMsgRec">"Estude mais! "</string>
+    <string name="strMsgRep">Tente novamente ano que vem!</string>
+    <string name="msgErro">Digite um valor</string>
+    <string name="strIcone">Icone relacionado a situação</string>
+</resources>

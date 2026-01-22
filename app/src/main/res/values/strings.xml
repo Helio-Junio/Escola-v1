@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">School v1.0</string>
+    <string name="strN1">Grade 1</string>
+    <string name="strN2">Grade 2</string>
+    <string name="strCalc">Calculate</string>
+    <string name="strMed">Average</string>
+    <string name="strStatus">Status</string>
+    <string name="strZero">0</string>
+    <string name="strSitAp">Approved</string>
+    <string name="strSitRec">Retake Test</string>
+    <string name="strSitRep">Disapproved</string>
+    <string name="strMsgAp">Congratulations!</string>
+    <string name="strMsgRec">Study more! It\'s still possible!</string>
+    <string name="strMsgRep">Please try again next year!</string>
+    <string name="msgErro">Type a number</string>
+    <string name="strIcone">icon related to the situation</string>
+</resources>
